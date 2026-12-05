@@ -1,0 +1,412 @@
+{
+  "generated_at": "2026-12-05T08:04:53.089958+00:00",
+  "sources": {
+    "coingecko_markets": [
+      "cache",
+      "cache"
+    ],
+    "coingecko_global": "cache",
+    "coingecko_solana_ecosystem": [
+      "cache",
+      "cache",
+      "cache",
+      "cache",
+      "cache",
+      "cache",
+      "cache",
+      "cache",
+      "cache",
+      "cache"
+    ]
+  },
+  "global": {
+    "total_market_cap_usd": 1677967617321.7583,
+    "total_volume_24h_usd": 218998166129.22052,
+    "market_cap_change_24h_pct": -12.660096758841108,
+    "btc_dominance_pct": 53.35309215398895,
+    "eth_dominance_pct": 10.196237520793943,
+    "active_cryptocurrencies": 21071
+  },
+  "head": {
+    "universe": "Head - market cap ranks 1-100",
+    "coin_count": 100,
+    "breadth": 0.21,
+    "market_cap_usd": 1695457293218.0,
+    "market_cap_change_24h_pct": -8.8991,
+    "momentum": -1.0,
+    "score": -0.748,
+    "label": "Risk-Off"
+  },
+  "tail": {
+    "universe": "Long tail - market cap ranks 101-500",
+    "coin_count": 382,
+    "breadth": 0.144,
+    "market_cap_usd": 36542532434.0,
+    "market_cap_change_24h_pct": -7.8927,
+    "momentum": -1.0,
+    "score": -0.8272,
+    "label": "Risk-Off"
+  },
+  "divergence": {
+    "spread_tail_minus_head": -0.0792,
+    "head_label": "Risk-Off",
+    "tail_label": "Risk-Off",
+    "verdict": "Head and long tail are broadly in sync."
+  },
+  "tail_movers": {
+    "gainers": [
+      {
+        "id": "o1-exchange",
+        "rank": 181,
+        "name": "o1.exchange",
+        "symbol": "O",
+        "price_usd": 0.83528,
+        "market_cap_usd": 133644794.0,
+        "volume_24h_usd": 17586347.0,
+        "pct_24h": 30.20627,
+        "pct_7d": 22.9942
+      },
+      {
+        "id": "nervos-network",
+        "rank": 345,
+        "name": "Nervos Network",
+        "symbol": "CKB",
+        "price_usd": 0.00108477,
+        "market_cap_usd": 54265632.0,
+        "volume_24h_usd": 34409478.0,
+        "pct_24h": 24.68918,
+        "pct_7d": 33.6232
+      },
+      {
+        "id": "starknet",
+        "rank": 116,
+        "name": "Starknet",
+        "symbol": "STRK",
+        "price_usd": 0.03867449,
+        "market_cap_usd": 305754630.0,
+        "volume_24h_usd": 281739139.0,
+        "pct_24h": 24.39439,
+        "pct_7d": 25.1172
+      },
+      {
+        "id": "kinesis-silver",
+        "rank": 154,
+        "name": "Kinesis Silver",
+        "symbol": "KAG",
+        "price_usd": 48.94,
+        "market_cap_usd": 178273408.0,
+        "volume_24h_usd": 233126.0,
+        "pct_24h": 12.57691,
+        "pct_7d": 12.4386
+      },
+      {
+        "id": "infinity-gaming",
+        "rank": 350,
+        "name": "Infinity Gaming",
+        "symbol": "$INF8",
+        "price_usd": 0.259765,
+        "market_cap_usd": 51952835.0,
+        "volume_24h_usd": 147390.0,
+        "pct_24h": 11.8819,
+        "pct_7d": 4.4156
+      },
+      {
+        "id": "storx",
+        "rank": 486,
+        "name": "StorX",
+        "symbol": "SRX",
+        "price_usd": 0.052324,
+        "market_cap_usd": 31817702.0,
+        "volume_24h_usd": 572768.0,
+        "pct_24h": 11.2712,
+        "pct_7d": 5.3789
+      },
+      {
+        "id": "apex-4",
+        "rank": 370,
+        "name": "APEX",
+        "symbol": "AP3X",
+        "price_usd": 0.0250558,
+        "market_cap_usd": 48385242.0,
+        "volume_24h_usd": 25884.0,
+        "pct_24h": 9.5344,
+        "pct_7d": -18.9811
+      },
+      {
+        "id": "mimblewimblecoin",
+        "rank": 272,
+        "name": "MimbleWimbleCoin",
+        "symbol": "MWC",
+        "price_usd": 6.7,
+        "market_cap_usd": 73833728.0,
+        "volume_24h_usd": 9763.52,
+        "pct_24h": 5.77419,
+        "pct_7d": -0.2424
+      },
+      {
+        "id": "diem",
+        "rank": 290,
+        "name": "Diem",
+        "symbol": "DIEM",
+        "price_usd": 1821.96,
+        "market_cap_usd": 67760954.0,
+        "volume_24h_usd": 2036274.0,
+        "pct_24h": 5.63821,
+        "pct_7d": -9.0447
+      },
+      {
+        "id": "a7a5",
+        "rank": 124,
+        "name": "A7A5",
+        "symbol": "A7A5",
+        "price_usd": 0.01160364,
+        "market_cap_usd": 250266545.0,
+        "volume_24h_usd": 2365.48,
+        "pct_24h": 5.12173,
+        "pct_7d": 0.3985
+      }
+    ],
+    "losers": [
+      {
+        "id": "ritual",
+        "rank": 195,
+        "name": "Ritual",
+        "symbol": "RITUAL",
+        "price_usd": 0.070931,
+        "market_cap_usd": 127676201.0,
+        "volume_24h_usd": 35037786.0,
+        "pct_24h": -44.12428,
+        "pct_7d": 189.1178
+      },
+      {
+        "id": "plasma",
+        "rank": 173,
+        "name": "Plasma",
+        "symbol": "XPL",
+        "price_usd": 0.02936883,
+        "market_cap_usd": 146517847.0,
+        "volume_24h_usd": 95425388.0,
+        "pct_24h": -35.55071,
+        "pct_7d": -35.3419
+      },
+      {
+        "id": "fartcoin",
+        "rank": 344,
+        "name": "Fartcoin",
+        "symbol": "FARTCOIN",
+        "price_usd": 0.054287,
+        "market_cap_usd": 54282379.0,
+        "volume_24h_usd": 23071794.0,
+        "pct_24h": -30.55606,
+        "pct_7d": -31.0268
+      },
+      {
+        "id": "compound-governance-token",
+        "rank": 193,
+        "name": "Compound",
+        "symbol": "COMP",
+        "price_usd": 12.52,
+        "market_cap_usd": 125164613.0,
+        "volume_24h_usd": 150906729.0,
+        "pct_24h": -28.22026,
+        "pct_7d": -30.4073
+      },
+      {
+        "id": "apecoin",
+        "rank": 444,
+        "name": "ApeCoin",
+        "symbol": "APE",
+        "price_usd": 0.03653348,
+        "market_cap_usd": 36533481.0,
+        "volume_24h_usd": 35807909.0,
+        "pct_24h": -27.29939,
+        "pct_7d": -47.7518
+      },
+      {
+        "id": "world-liberty-financial",
+        "rank": 142,
+        "name": "World Liberty Financial",
+        "symbol": "WLFI",
+        "price_usd": 0.00773372,
+        "market_cap_usd": 206281873.0,
+        "volume_24h_usd": 68038629.0,
+        "pct_24h": -26.30936,
+        "pct_7d": -58.4041
+      },
+      {
+        "id": "edgex",
+        "rank": 340,
+        "name": "edgeX",
+        "symbol": "EDGE",
+        "price_usd": 0.158086,
+        "market_cap_usd": 55330264.0,
+        "volume_24h_usd": 3340436.0,
+        "pct_24h": -25.60931,
+        "pct_7d": -34.2981
+      },
+      {
+        "id": "tagger",
+        "rank": 366,
+        "name": "TAGGER",
+        "symbol": "TAG",
+        "price_usd": 0.00044714,
+        "market_cap_usd": 48677830.0,
+        "volume_24h_usd": 1876410.0,
+        "pct_24h": -25.4444,
+        "pct_7d": -1.6784
+      },
+      {
+        "id": "numa-x",
+        "rank": 349,
+        "name": "NUMA-X",
+        "symbol": "CRX",
+        "price_usd": 0.051893,
+        "market_cap_usd": 51893185.0,
+        "volume_24h_usd": 188243.0,
+        "pct_24h": -22.38196,
+        "pct_7d": -30.4417
+      },
+      {
+        "id": "chip-2",
+        "rank": 426,
+        "name": "USD.AI",
+        "symbol": "CHIP",
+        "price_usd": 0.0191949,
+        "market_cap_usd": 38389804.0,
+        "volume_24h_usd": 8171712.0,
+        "pct_24h": -22.16954,
+        "pct_7d": -30.7026
+      }
+    ]
+  },
+  "solana_ecosystem": {
+    "coin_count": 2500,
+    "total_market_cap_usd": 350540424900.0,
+    "market_cap_change_24h_pct": -2.4105,
+    "note": "Sum over tokens CoinGecko tags with the solana-ecosystem category (listed universe, not a chain-level metric). Aggregated over the top 2,500 by market cap; the remaining tagged tokens are dust by value.",
+    "top": [
+      {
+        "id": "tether",
+        "rank": 2,
+        "name": "Tether",
+        "symbol": "USDT",
+        "price_usd": 0.998781,
+        "market_cap_usd": 172467405990.0,
+        "volume_24h_usd": 142069855869.0,
+        "pct_24h": 0.0138,
+        "pct_7d": null
+      },
+      {
+        "id": "usd-coin",
+        "rank": 4,
+        "name": "USDC",
+        "symbol": "USDC",
+        "price_usd": 0.999359,
+        "market_cap_usd": 68852197086.0,
+        "volume_24h_usd": 36576752879.0,
+        "pct_24h": 0.02847,
+        "pct_7d": null
+      },
+      {
+        "id": "solana",
+        "rank": 7,
+        "name": "Solana",
+        "symbol": "SOL",
+        "price_usd": 57.7,
+        "market_cap_usd": 34217299970.0,
+        "volume_24h_usd": 9967076865.0,
+        "pct_24h": -13.70175,
+        "pct_7d": null
+      },
+      {
+        "id": "usds",
+        "rank": 14,
+        "name": "USDS",
+        "symbol": "USDS",
+        "price_usd": 1.0,
+        "market_cap_usd": 6872450500.0,
+        "volume_24h_usd": 792275375.0,
+        "pct_24h": -0.01967,
+        "pct_7d": null
+      },
+      {
+        "id": "chainlink",
+        "rank": 15,
+        "name": "Chainlink",
+        "symbol": "LINK",
+        "price_usd": 7.55,
+        "market_cap_usd": 5791005901.0,
+        "volume_24h_usd": 641055366.0,
+        "pct_24h": -10.65666,
+        "pct_7d": null
+      },
+      {
+        "id": "wrapped-bitcoin",
+        "rank": null,
+        "name": "Wrapped Bitcoin",
+        "symbol": "WBTC",
+        "price_usd": 44652.0,
+        "market_cap_usd": 5236826983.0,
+        "volume_24h_usd": 1502533830.0,
+        "pct_24h": -11.66787,
+        "pct_7d": null
+      },
+      {
+        "id": "ethena-usde",
+        "rank": 18,
+        "name": "Ethena USDe",
+        "symbol": "USDE",
+        "price_usd": 0.998585,
+        "market_cap_usd": 4810301727.0,
+        "volume_24h_usd": 70501304.0,
+        "pct_24h": -0.0238,
+        "pct_7d": null
+      },
+      {
+        "id": "coinbase-wrapped-btc",
+        "rank": null,
+        "name": "Coinbase Wrapped BTC",
+        "symbol": "CBBTC",
+        "price_usd": 44701.0,
+        "market_cap_usd": 4786551770.0,
+        "volume_24h_usd": 1509733956.0,
+        "pct_24h": -11.04841,
+        "pct_7d": null
+      },
+      {
+        "id": "global-dollar",
+        "rank": 29,
+        "name": "Global Dollar",
+        "symbol": "USDG",
+        "price_usd": 0.999967,
+        "market_cap_usd": 2509564312.0,
+        "volume_24h_usd": 763467324.0,
+        "pct_24h": 0.00063,
+        "pct_7d": null
+      },
+      {
+        "id": "ondo-us-dollar-yield",
+        "rank": 31,
+        "name": "Ondo US Dollar Yield",
+        "symbol": "USDY",
+        "price_usd": 1.16,
+        "market_cap_usd": 2376710712.0,
+        "volume_24h_usd": 12710895.0,
+        "pct_24h": 0.14889,
+        "pct_7d": null
+      }
+    ]
+  },
+  "crosscheck": {
+    "provider": "CoinMarketCap",
+    "status": "ok",
+    "method": "CoinGecko head (top 100) prices vs CMC listings/latest top 100, matched by symbol (highest-ranked CMC entry).",
+    "matched": 78,
+    "median_abs_deviation_pct": 0.279,
+    "mean_abs_deviation_pct": 0.3025,
+    "max_abs_deviation": {
+      "symbol": "NEXO",
+      "deviation_pct": 1.0222
+    }
+  }
+}
