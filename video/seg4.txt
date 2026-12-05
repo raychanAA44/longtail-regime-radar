@@ -1,0 +1,1 @@
+The numbers are cross-checked. Prices are validated against a second source, CoinMarketCap: seventy-eight coins matched, with a median deviation of just zero point two eight percent. The dashboard also aggregates the Solana ecosystem — and connects to a Phantom wallet, right in the page.

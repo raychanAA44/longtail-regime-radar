@@ -1,0 +1,11 @@
+Long-Tail Regime Radar — demo narration (edge-tts en-GB-RyanNeural, -5%)
+
+[1] Every market-regime tool watches the same one hundred coins at the top of the market. But the long tail — ranks one hundred and one to five hundred — often moves first, and moves differently. Until now, nobody scored it.
+
+[2] Long-Tail Regime Radar fixes that. Powered by the CoinGecko API, it computes a single regime score — breadth plus momentum — separately for the head and for the long tail, and shows the divergence between them, side by side.
+
+[3] This is the snapshot from December the fifth. The head scores minus zero point seven five: Risk-Off. The long tail scores minus zero point eight three: also Risk-Off, but weaker — a spread of minus zero point zero eight. The tail's movers: O up thirty percent, CKB up twenty-five, Ritual down forty-four. None of them appear on any top-one-hundred board.
+
+[4] The numbers are cross-checked. Prices are validated against a second source, CoinMarketCap: seventy-eight coins matched, with a median deviation of just zero point two eight percent. The dashboard also aggregates the Solana ecosystem — and connects to a Phantom wallet, right in the page.
+
+[5] Long-Tail Regime Radar. Built for the CoinGecko and Superteam Long Tail hackathon, with data provided by CoinGecko. It is live at raychanaa44 dot github dot io, slash longtail-regime-radar.

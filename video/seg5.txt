@@ -1,0 +1,1 @@
+Long-Tail Regime Radar. Built for the CoinGecko and Superteam Long Tail hackathon, with data provided by CoinGecko. It is live at raychanaa44 dot github dot io, slash longtail-regime-radar.

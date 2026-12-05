@@ -1,0 +1,1 @@
+Long-Tail Regime Radar fixes that. Powered by the CoinGecko API, it computes a single regime score — breadth plus momentum — separately for the head and for the long tail, and shows the divergence between them, side by side.
